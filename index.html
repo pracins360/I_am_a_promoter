@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GDC Companion</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <div class="brand" id="brandTitle">GDC Companion</div>
+        <div class="subtitle" id="brandSubtitle">Start free. Execute daily. Grow globally.</div>
+      </div>
+
+      <div class="right">
+        <select id="lang" class="select">
+          <option value="en">EN</option>
+          <option value="es">ES</option>
+          <option value="pap">PAP</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="row">
+        <div class="pid">
+          <div class="label" id="pidLabel">Promotor ID</div>
+          <div class="pidRow">
+            <input id="pidInput" class="input" placeholder="e.g. IRVING01" />
+            <button id="pidSave" class="btn">Save</button>
+          </div>
+          <div class="hint" id="pidHint">
+            Tip: share your link like <span class="mono">...?pid=YOURID</span>
+          </div>
+        </div>
+
+        <div class="status">
+          <div class="label" id="statusLabel">Status</div>
+          <div id="statusBox" class="statusBox">Ready</div>
+          <div class="hint" id="statusHint">Your ID will be attached to forms automatically.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <button class="tile t1" id="btnJoin">
+        <div class="tileTitle" id="tJoin">Become a Promotor (Free)</div>
+        <div class="tileDesc" id="dJoin">Instant signup → then join intro meeting.</div>
+      </button>
+
+      <button class="tile t2" id="btnBusiness">
+        <div class="tileTitle" id="tBiz">Start Business 30-day Trial</div>
+        <div class="tileDesc" id="dBiz">Low friction onboarding for stores.</div>
+      </button>
+
+      <button class="tile t3" id="btnDaily">
+        <div class="tileTitle" id="tDaily">Daily Action Kit</div>
+        <div class="tileDesc" id="dDaily">10 posts/day + scripts + follow-ups.</div>
+      </button>
+
+      <button class="tile t4" id="btnLucky">
+        <div class="tileTitle" id="tLucky">Lucky Center / YTC</div>
+        <div class="tileDesc" id="dLucky">What it is + how to use it.</div>
+      </button>
+    </section>
+
+    <section class="panel hidden" id="panel">
+      <div class="panelHead">
+        <div class="panelTitle" id="panelTitle">Panel</div>
+        <button class="btn ghost" id="panelClose">Close</button>
+      </div>
+      <div class="panelBody" id="panelBody"></div>
+    </section>
+
+    <footer class="foot">
+      <a id="linkMeeting" class="footLink" target="_blank" rel="noreferrer">Intro Meeting</a>
+      <a id="linkGroup" class="footLink" target="_blank" rel="noreferrer">WhatsApp Group</a>
+      <a id="linkSupport" class="footLink" target="_blank" rel="noreferrer">Support</a>
+    </footer>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
