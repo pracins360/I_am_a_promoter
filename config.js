@@ -11,8 +11,9 @@ window.GDC_CONFIG = {
   whatsappGroupUrl: "https://chat.whatsapp.com/LVjfWsdwEKUIYPrm7zxgmM",
 
   // Support (change YOURNUMBER)
-  supportUrl: "https://wa.me/YOURNUMBER?text=Hi%20I%20need%20help%20with%20GDC%20Companion",
+  supportUrl: "https://wa.me/59995120536?text=Hi%20I%20need%20help%20with%20GDC%20Companion",
 
   // Optional info page (you can change later)
   luckyCenterInfoUrl: "https://example.com/lucky-center-info"
 };
+
